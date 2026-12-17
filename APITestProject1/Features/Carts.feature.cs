@@ -138,13 +138,13 @@ namespace APITestProject1.Features
     await testRunner.AndAsync("I add product 98 with quantity 1 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
 #line 10
-    await testRunner.AndAsync("I add product 1 with quantity 2 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
+    await testRunner.AndAsync("I add product 1 with quantity 1 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
 #line 11
     await testRunner.AndAsync("I add product 2 with quantity 3 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
 #line 12
-    await testRunner.AndAsync("I add product 3 with quantity 1 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
+    await testRunner.AndAsync("I add product 3 with quantity 2 to my cart", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
 #line 13
     await testRunner.WhenAsync("I create the cart for user 1", ((string)(null)), ((global::Reqnroll.Table)(null)), "When ");
