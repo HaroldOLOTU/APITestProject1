@@ -13,12 +13,6 @@ namespace APITestProject1.StepDefinitions
 
          public AuthenticationStepDefs(ScenarioState state) => _state = state;
 
-        //public AuthenticationStepDefs(ScenarioState state)
-        //{
-        //    _state = state;
-        //}
-
-
         private ApiClients Api => _state.Api!;
 
         // 1a. Authenticate and store the access token
@@ -32,7 +26,7 @@ namespace APITestProject1.StepDefinitions
         {
             await LoginAndStoreTokenAsync(username, password);
             Assert.That(_state.AccessToken, Is.Not.Null.And.Not.Empty,
-                $"Login failed. Response body: {_state.LastResponse?.Body}");
+                $"Login successful. Response body: {_state.LastResponse?.Body}");
         }
 
         [Then(@"^an access token should be stored$")]
